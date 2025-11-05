@@ -1,0 +1,14 @@
+/home/daniel/Documentos/Projetos/akalabeth/obj/Debug/net9.0/akalabeth.GeneratedMSBuildEditorConfig.editorconfig
+/home/daniel/Documentos/Projetos/akalabeth/obj/Debug/net9.0/akalabeth.AssemblyInfoInputs.cache
+/home/daniel/Documentos/Projetos/akalabeth/obj/Debug/net9.0/akalabeth.AssemblyInfo.cs
+/home/daniel/Documentos/Projetos/akalabeth/obj/Debug/net9.0/akalabeth.csproj.CoreCompileInputs.cache
+/home/daniel/Documentos/Projetos/akalabeth/bin/Debug/net9.0/akalabeth
+/home/daniel/Documentos/Projetos/akalabeth/bin/Debug/net9.0/akalabeth.deps.json
+/home/daniel/Documentos/Projetos/akalabeth/bin/Debug/net9.0/akalabeth.runtimeconfig.json
+/home/daniel/Documentos/Projetos/akalabeth/bin/Debug/net9.0/akalabeth.dll
+/home/daniel/Documentos/Projetos/akalabeth/bin/Debug/net9.0/akalabeth.pdb
+/home/daniel/Documentos/Projetos/akalabeth/obj/Debug/net9.0/akalabeth.dll
+/home/daniel/Documentos/Projetos/akalabeth/obj/Debug/net9.0/refint/akalabeth.dll
+/home/daniel/Documentos/Projetos/akalabeth/obj/Debug/net9.0/akalabeth.pdb
+/home/daniel/Documentos/Projetos/akalabeth/obj/Debug/net9.0/akalabeth.genruntimeconfig.cache
+/home/daniel/Documentos/Projetos/akalabeth/obj/Debug/net9.0/ref/akalabeth.dll
